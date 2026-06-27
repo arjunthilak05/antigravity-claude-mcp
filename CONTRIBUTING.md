@@ -5,7 +5,7 @@ Thanks for considering a contribution! This project is intentionally tiny and de
 ## Dev setup
 
 ```bash
-git clone https://github.com/arjunthilakeros/antigravity-claude-mcp
+git clone https://github.com/arjunthilak05/antigravity-claude-mcp
 cd antigravity-claude-mcp
 npm test            # smoke test (no agy / network needed)
 node bin/cli.mjs doctor   # checks your local agy + auth (calls the model)

@@ -36,11 +36,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/arjunthilakeros/antigravity-claude-mcp.git"
+    "url": "git+https://github.com/arjunthilak05/antigravity-claude-mcp.git"
   },
-  "homepage": "https://github.com/arjunthilakeros/antigravity-claude-mcp#readme",
+  "homepage": "https://github.com/arjunthilak05/antigravity-claude-mcp#readme",
   "bugs": {
-    "url": "https://github.com/arjunthilakeros/antigravity-claude-mcp/issues"
+    "url": "https://github.com/arjunthilak05/antigravity-claude-mcp/issues"
   },
   "license": "MIT",
   "author": "Arjun Thilak"
